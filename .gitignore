@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+temp_camera.jpg
+temp_reference.jpg
+*.pyc
